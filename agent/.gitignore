@@ -5,3 +5,5 @@ models-store.json
 mcp-project-approvals.json
 pi-subagents
 trust/lsp.json
+mcp-last-seen-version.json
+pi-web-access/last-seen-version.json

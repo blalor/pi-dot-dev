@@ -1,40 +1,5 @@
 {
     "providers": {
-        "llama": {
-            "name": "Llama.app",
-            "baseUrl": "http://127.0.0.1:9931/v1",
-            "api": "openai-completions",
-            "apiKey": "llama",
-            "models": [
-                {
-                    "id": "deepreinforce-ai/Ornith-1.0-35B-GGUF:Q4_K_M",
-                    "name": "Ornith 1.0 35B Q4_K_M (Llama.app)",
-                    "input": ["text"],
-                    "contextWindow": 4096,
-                    "maxTokens": 1024
-                },
-                {
-                    "id": "ggml-org/LFM3-Omni-2B-GGUF:Q8_0",
-                    "name": "LFM3 Omni 2B Q8_0 (Llama.app)",
-                    "input": ["text", "image"],
-                    "contextWindow": 65536,
-                    "maxTokens": 1024
-                }
-            ]
-        },
-        "lmstudio": {
-            "baseUrl": "http://127.0.0.1:1234/v1",
-            "apiKey": "null",
-            "api": "openai-responses",
-            "models": [
-                {
-                    "id": "qwen/qwen3.6-35b-a3b",
-                    "reasoning": true,
-                    "contextWindow": 262144,
-                    "maxTokens": 128000
-                }
-            ]
-        },
         "wandb": {
             "baseUrl": "https://api.inference.wandb.ai/v1",
             "api": "openai-completions",

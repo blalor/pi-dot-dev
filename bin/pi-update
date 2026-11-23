@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -e -u -o pipefail
 
+export PI_OFFLINE=0
+
 cd "$( dirname "${0}" )/.."
 
 echo "==> npm update"
