@@ -2,6 +2,13 @@
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
   "defaultThinkingLevel": "medium",
+  "compaction": {
+    "modelOverrides": {
+      "llama.cpp/ggml-org/Qwen3.8-27B-GGUF:Q8_0": {
+        "keepRecentTokens": 8000
+      }
+    }
+  },
   "defaultTools": [
     "+codemode"
   ],
