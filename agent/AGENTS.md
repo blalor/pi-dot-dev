@@ -66,6 +66,19 @@ Pull requests should include a brief synopsis of _why_ it is being created, in a
 
 Assume the reader of the PR (title, body, and contents) has none of the context you did. Do not mention prior implementations, implementation details only relevant to the current session, or other pieces of information that only live locally.
 
+Format markdown tables legibly in source, so that they are readable without needing to be rendered.  Column separators should be aligned, all cells in a column should be the same width.  For example, instead of:
+
+    | Identity | Intended use |
+    | --- | --- |
+    | `automation-pr-author` | Open generated-update PRs from Flox and codegen workflows. |
+
+do:
+
+    | Identity               | Intended use                                               |
+    | ---------------------- | ---------------------------------------------------------- |
+    | `automation-pr-author` | Open generated-update PRs from Flox and codegen workflows. |
+
+
 ## coding style guide
 
 ### whitespace
@@ -84,4 +97,6 @@ Only include "validation" sections of a PR body if it contains information that 
 
 ### behavioral tests
 
-They're stupid. If you're just parsing a static file to make sure there's a static value in there, that's not a test. It's barely even a safeguard. Don't do them.
+Commit tests only when they catch a behavioral regression. Checks that just restate the implementation, such as checks for log fields or values assigned directly in code, are fine for local verification but must not be committed.
+
+If you're creating a test that just parses a static file to make sure there's a static value in there, that's not a test. It's barely even a safeguard. Don't create them.
